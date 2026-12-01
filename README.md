@@ -195,3 +195,6 @@ saya dan saya buatkan section-nya sesuai desain.
 - **Backend**: `npm run build` di folder `backend` → jalankan
   `node dist/server.js` di server (VPS/Railway/Render/dll, asal ada Node
   22+). Set env var `PORT` dan `CORS_ORIGIN` sesuai domain frontend.
+
+## 🌐 Live Demo
+[Buka website](https://fosti-recruitmen-buka.vercel.app)
