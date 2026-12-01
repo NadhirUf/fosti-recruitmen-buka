@@ -1,8 +1,22 @@
 # FOSTI UMS - Website Open Recruitment
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?logo=vercel)](https://fosti-recruitmen-buka.vercel.app)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+
+🌐 **Live Demo:** [https://fosti-recruitmen-buka.vercel.app](https://fosti-recruitmen-buka.vercel.app)
+
+> Versi ini: tampilan pendaftaran **dibuka**. Versi dengan pendaftaran ditutup ada di repo [fosti-recruitmen](https://github.com/NadhirUf/fosti-recruitmen).
+
+## 📁 Struktur Project
+
+```
 fosti-recruitment/
 ├── frontend/ React + TypeScript + Vite + Tailwind (tampilan + animasi scroll)
 └── backend/ Node.js + TypeScript (API pendaftaran + database + rate limit)
+```
 
 ## Kenapa stack ini?
 
@@ -195,6 +209,3 @@ saya dan saya buatkan section-nya sesuai desain.
 - **Backend**: `npm run build` di folder `backend` → jalankan
   `node dist/server.js` di server (VPS/Railway/Render/dll, asal ada Node
   22+). Set env var `PORT` dan `CORS_ORIGIN` sesuai domain frontend.
-
-## 🌐 Live Demo
-[Buka website](https://fosti-recruitmen-buka.vercel.app)
